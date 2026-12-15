@@ -6,7 +6,7 @@
 	"type": "module",
 	"dependencies": {
 		"@edave64/doki-doki-dialog-generator-pack-format": "^2.0.0-alpha.28",
-		"glob": "^13.0.6",
+		"glob": "^15.0.3",
 		"json-stable-stringify": "^1.2.1"
 	},
 	"devDependencies": {
