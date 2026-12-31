@@ -90,8 +90,8 @@ packages:
   '@edave64/doki-doki-dialog-generator-pack-format@2.0.1':
     resolution: {integrity: sha512-10NUHjAm+oypjmYnu6o7unlVl9OtHOAjlsSrxQjqkcw5UyWNqcmjh7EUtJU5wYAF0cfLN2Azw3yDNEwh9n+0EA==, tarball: https://npm.pkg.github.com/download/@edave64/doki-doki-dialog-generator-pack-format/2.0.1/e7ab9af771d904fdde3faf2bdb8b2e1cce89ef62}
 
-  '@isaacs/nonrecursive-glob-match@1.1.0':
-    resolution: {integrity: sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw==}
+  '@isaacs/nonrecursive-glob-match@1.1.14':
+    resolution: {integrity: sha512-eqjzNmPw1AyLqUOgS+CPLPCYk05vmZ1yXZeUg+Mv0Fg2YTCtPWVT87/Mf9Ybmhdvp4MSpUQofsme45w6pj+p9Q==}
 
   '@types/json-stable-stringify@1.2.0':
     resolution: {integrity: sha512-PEHY3ohqolHqAzDyB1+31tFaAMnoLN7x/JgdcGmNZ2uvtEJ6rlFCUYNQc0Xe754xxCYLNGZbLUGydSE6tS4S9A==}
@@ -242,7 +242,7 @@ snapshots:
 
   '@edave64/doki-doki-dialog-generator-pack-format@2.0.1': {}
 
-  '@isaacs/nonrecursive-glob-match@1.1.0': {}
+  '@isaacs/nonrecursive-glob-match@1.1.14': {}
 
   '@types/json-stable-stringify@1.2.0':
     dependencies:
@@ -348,7 +348,7 @@ snapshots:
 
   minimatch@11.0.12:
     dependencies:
-      '@isaacs/nonrecursive-glob-match': 1.1.0
+      '@isaacs/nonrecursive-glob-match': 1.1.14
       brace-expansion: 5.1.4
 
   object-keys@1.1.1: {}
